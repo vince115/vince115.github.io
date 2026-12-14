@@ -2,15 +2,16 @@
 <html lang="zh-TW">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="refresh" content="0; url=https://vince115-blog.vercel.app/" />
-    <link rel="canonical" href="https://vince115-blog.vercel.app/" />
-    <title>Redirecting…</title>
-    <script>location.replace("https://vince115-blog.vercel.app/");</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>網站已搬家</title>
+    <link rel="canonical" href="https://blog.vince115.workers.dev/" />
+    <noscript><meta http-equiv="refresh" content="0; url=https://blog.vince115.workers.dev/" /></noscript>
+    <script>
+      // 保留路徑、查詢字串與 # 片段；GitHub Pages 無法回傳 301
+      location.replace("https://blog.vince115.workers.dev" + location.pathname + location.search + location.hash);
+    </script>
   </head>
   <body>
-    <p>
-      Redirecting to
-      <a href="https://vince115-blog.vercel.app/">vince115-blog.vercel.app</a>
-    </p>
+    <p>網站已搬到 <a href="https://blog.vince115.workers.dev/">blog.vince115.workers.dev</a></p>
   </body>
 </html>
